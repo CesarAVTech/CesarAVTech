@@ -1,4 +1,4 @@
-## Bem-vindo(a) ao perfil do Cav Technology 😁
+## Bem-vindo(a) ao perfil do Ziranius Tech 😁
 
  <div>
    <a href="https://github.com/Ziranius Tech">
