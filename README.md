@@ -2,8 +2,8 @@
 
  <div>
    <a href="https://github.com/ZiraniusTech">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ZiraniusTech&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZiraniusTech&layout=compact&langs_count=6&theme=tokyonight"/>
+   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ZiraniusTech&show_icons=true&theme=blueberry&include_all_commits=true&count_private=true"/>
+   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZiraniusTech&layout=compact&langs_count=6&theme=blueberry"/>
 </div>
     
 <div style="display: inline_block"><br>
