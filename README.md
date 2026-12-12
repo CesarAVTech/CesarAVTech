@@ -1,9 +1,9 @@
-## Bem-vindo(a) ao perfil do ZiraniusTech 😁
+## Bem-vindo(a) ao perfil do CesarAVTech 😁
 
  <div>
-   <a href="https://github.com/ZiraniusTech">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ZiraniusTech&show_icons=true&theme=blueberry&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZiraniusTech&layout=compact&langs_count=6&theme=blueberry"/>
+   <a href="https://github.com/CesarAVTech">
+   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CesarAVTech&show_icons=true&theme=blueberry&include_all_commits=true&count_private=true"/>
+   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CesarAVTech&layout=compact&langs_count=6&theme=blueberry"/>
 </div>
     
 <div style="display: inline_block"><br>
